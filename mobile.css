@@ -1,0 +1,64 @@
+.activity-panel{margin-top:24px}
+.activity-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.activity-head select{width:auto;margin:0;padding:10px 14px}
+.activity-head span,.medal.earned small:last-child{color:#8ecaff}
+#activity-chart{margin-bottom:32px}
+.activity-grid,.medals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.activity-grid>div,.medal{padding:18px;border:1px solid #253951;border-radius:16px;background:#08121f}
+.activity-grid b,.stage-time span{font-size:1.55rem;font-weight:600;font-variant-numeric:tabular-nums;color:#e3efff}
+.activity-panel small,.stage-time small{display:block;color:#a6bad2;font-size:.82rem;margin-top:5px}
+.activity-bars{display:flex;gap:clamp(2px,1vw,12px);height:124px;margin:26px 0 42px;background:repeating-linear-gradient(to top,#26436155 0 1px,transparent 1px 31px)}
+.activity-bars div{position:relative;flex:1;min-width:0;display:flex;align-items:end;justify-content:center}
+.activity-bars i{width:100%;max-width:48px;min-height:2px;border-radius:6px 6px 0 0;background:linear-gradient(#89ceff,#1862c8);box-shadow:0 0 18px #328eff30}
+.activity-bars small{position:absolute;top:100%;font-size:.72rem}
+.medals{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}
+.medal{display:flex;gap:14px;color:#99aec7}
+.medal svg{flex:none}
+.medal>div{flex:1;min-width:0}
+.medal h3{font-size:1rem}
+.medal progress{width:100%;height:6px;margin:12px 0 2px;accent-color:#53aaff}
+.medal.earned{color:#ecf6ff;background:linear-gradient(125deg,#143861,#081525);border-color:#447db8}
+.medal.earned svg{color:#9edbff;filter:drop-shadow(0 0 7px #399aff)}
+.stage-time{padding:0 15px}
+.stage-time+.stage-time{border-left:1px solid #34516e}
+.training-stage .stage-time #workout-clock{font-size:1.65rem;color:#79beff}
+.key-help{text-align:center;font-size:.8rem;color:#93a9c1;margin-top:18px}
+.training-stage .stage-media{max-width:min(100%,max(510px,78svh));margin:auto}
+.reference-progress{min-width:0}
+.reference-progress-label span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.reference-progress-label span:last-child{flex:none}
+@media(pointer:coarse){.key-help{display:none}}
+@media(max-width:760px){
+ .header{padding:12px 16px;flex-wrap:wrap;gap:8px}.header nav{width:100%;display:flex;order:3;justify-content:space-between;gap:0}.header nav a{padding:12px 6px;font-size:clamp(.78rem,3.55vw,.98rem)}
+ .settings-button{margin-left:auto}
+ main{padding:18px 14px 60px;min-width:0}
+ .two-col,.wizard-review,.wizard-exercises,.form-grid,.plan-hero{grid-template-columns:minmax(0,1fr);gap:14px}
+ .panel,dialog{padding:16px;min-width:0;overflow-wrap:anywhere}
+ dialog{max-width:calc(100vw - 24px);max-height:90svh;overflow:auto}
+ .activity-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .activity-grid>div{padding:12px}.activity-grid b{font-size:1.2rem}
+ .activity-head h2,.shop-heading h2{font-size:1.35rem}
+ .activity-bars small{font-size:.62rem}
+ .exercise-choice{padding:13px 44px 13px 10px;gap:8px}
+ .exercise-choice .favorite-toggle{right:1px;top:50%;transform:translateY(-50%);width:42px;min-height:44px}
+ .exercise-choice h3{font-size:.92rem}.exercise-choice .pick-button{width:40px;height:44px}
+ .wizard-row,.page-head,.history-item,.shop-heading,.reward-banner,.settings-field,.filters{flex-wrap:wrap}
+ .wizard-row-title{min-width:0;overflow-wrap:anywhere}.wizard-row .order-controls button{width:42px;min-height:44px}
+ .wizard-bottom{bottom:0;padding:12px 12px calc(12px + env(safe-area-inset-bottom))}
+ .wizard-bottom .actions button{min-width:110px;white-space:normal}
+ .training-stage .stage-top{margin-bottom:12px}.training-stage .stage-top>button{width:44px;height:44px;min-height:44px}
+ .training-stage .stage-caption h1{font-size:1.25rem;overflow-wrap:anywhere}
+ .training-stage .stage-caption>div:last-child{gap:0;flex-wrap:nowrap}
+ .stage-time{padding:0 10px}.stage-time small{font-size:.74rem}
+ .training-stage .stage-controls{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+ .training-stage .stage-controls button{width:100%;padding:12px 6px;min-height:46px;white-space:normal}
+ .training-stage .stage-controls .primary{grid-column:1/-1;grid-row:1}
+ .key-help{display:none}.stage-countdown strong{font-size:clamp(3rem,15vw,5rem)}
+ .carousel-stage .program-card{max-width:calc(100vw - 68px)}
+ .carousel-stage .card-body{max-height:100%;overflow:auto}
+ .carousel-controls button{z-index:25}
+ .shop-item{padding:14px 10px;min-width:0}.shop-item button{padding:10px 4px;white-space:normal}
+ .stats-grid,.plan-metrics{gap:8px;grid-template-columns:repeat(auto-fit,minmax(108px,1fr))}
+ .stats-grid .stat{padding:12px;min-width:0}
+ input,select,textarea{font-size:16px}
+}
