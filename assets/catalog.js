@@ -1,7 +1,7 @@
 const moves = [
   {
     "name": "Шаг на месте",
-    "image": "assets/images/exercises/march.png",
+    "image": "assets/images/workout/march.webp",
     "seconds": 45,
     "sets": 1,
     "rest": 15,
@@ -9,7 +9,7 @@ const moves = [
   },
   {
     "name": "Круги плечами",
-    "image": "assets/images/exercises/shoulders.png",
+    "image": "assets/images/workout/shoulders.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 15,
@@ -17,7 +17,7 @@ const moves = [
   },
   {
     "name": "Круги руками",
-    "image": "assets/images/exercises/arm-circles.png",
+    "image": "assets/images/workout/arm-circles.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 15,
@@ -25,7 +25,7 @@ const moves = [
   },
   {
     "name": "Приставной шаг",
-    "image": "assets/images/exercises/side-step.png",
+    "image": "assets/images/workout/side-step.webp",
     "seconds": 45,
     "sets": 2,
     "rest": 20,
@@ -33,7 +33,7 @@ const moves = [
   },
   {
     "name": "Джампинг-джек",
-    "image": "assets/images/exercises/jumping-jack.png",
+    "image": "assets/images/workout/jumping-jack.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 25,
@@ -41,7 +41,7 @@ const moves = [
   },
   {
     "name": "Приседания",
-    "image": "assets/images/exercises/squat.png",
+    "image": "assets/images/workout/squat.webp",
     "seconds": 40,
     "sets": 2,
     "rest": 30,
@@ -49,7 +49,7 @@ const moves = [
   },
   {
     "name": "Вставание со стула",
-    "image": "assets/images/exercises/chair-squat.png",
+    "image": "assets/images/workout/chair-squat.webp",
     "seconds": 40,
     "sets": 2,
     "rest": 30,
@@ -57,7 +57,7 @@ const moves = [
   },
   {
     "name": "Подъёмы на носки",
-    "image": "assets/images/exercises/heel-raise.png",
+    "image": "assets/images/workout/heel-raise.webp",
     "seconds": 35,
     "sets": 2,
     "rest": 20,
@@ -65,7 +65,7 @@ const moves = [
   },
   {
     "name": "Отжимания от стены",
-    "image": "assets/images/exercises/wall-push.png",
+    "image": "assets/images/workout/wall-push.webp",
     "seconds": 40,
     "sets": 2,
     "rest": 30,
@@ -73,7 +73,7 @@ const moves = [
   },
   {
     "name": "Отжимания с колен",
-    "image": "assets/images/exercises/knee-push.png",
+    "image": "assets/images/workout/knee-push.webp",
     "seconds": 40,
     "sets": 2,
     "rest": 35,
@@ -81,7 +81,7 @@ const moves = [
   },
   {
     "name": "Тяга резинки к поясу",
-    "image": "assets/images/exercises/band-row.png",
+    "image": "assets/images/workout/band-row.webp",
     "seconds": 40,
     "sets": 2,
     "rest": 30,
@@ -89,7 +89,7 @@ const moves = [
   },
   {
     "name": "Ягодичный мост",
-    "image": "assets/images/exercises/bridge.png",
+    "image": "assets/images/workout/bridge.webp",
     "seconds": 40,
     "sets": 2,
     "rest": 30,
@@ -97,7 +97,7 @@ const moves = [
   },
   {
     "name": "Поочерёдное опускание руки и ноги",
-    "image": "assets/images/exercises/dead-bug.png",
+    "image": "assets/images/workout/dead-bug.webp",
     "seconds": 35,
     "sets": 2,
     "rest": 25,
@@ -105,7 +105,7 @@ const moves = [
   },
   {
     "name": "Вытяжение руки и ноги на четвереньках",
-    "image": "assets/images/exercises/bird-dog.png",
+    "image": "assets/images/workout/bird-dog.webp",
     "seconds": 35,
     "sets": 2,
     "rest": 25,
@@ -113,7 +113,7 @@ const moves = [
   },
   {
     "name": "Подъём коленей стоя",
-    "image": "assets/images/exercises/standing-knee.png",
+    "image": "assets/images/workout/standing-knee.webp",
     "seconds": 35,
     "sets": 2,
     "rest": 20,
@@ -121,7 +121,7 @@ const moves = [
   },
   {
     "name": "Планка на предплечьях",
-    "image": "assets/images/exercises/plank.png",
+    "image": "assets/images/workout/plank.webp",
     "seconds": 20,
     "sets": 2,
     "rest": 30,
@@ -129,7 +129,7 @@ const moves = [
   },
   {
     "name": "Раскрытие плеч стоя",
-    "image": "assets/images/exercises/chest-open.png",
+    "image": "assets/images/workout/chest-open.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 10,
@@ -137,7 +137,7 @@ const moves = [
   },
   {
     "name": "Растяжка икроножных мышц",
-    "image": "assets/images/exercises/calf-stretch.png",
+    "image": "assets/images/workout/calf-stretch.webp",
     "seconds": 20,
     "sets": 1,
     "rest": 10,
@@ -145,7 +145,7 @@ const moves = [
   },
   {
     "name": "Поза ребёнка",
-    "image": "assets/images/exercises/child.png",
+    "image": "assets/images/workout/child.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 10,
@@ -153,7 +153,7 @@ const moves = [
   },
   {
     "name": "Спокойное дыхание стоя",
-    "image": "assets/images/exercises/breathing.png",
+    "image": "assets/images/workout/breathing.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 10,
@@ -161,7 +161,7 @@ const moves = [
   },
   {
     "name": "Повороты головы",
-    "image": "assets/images/exercises/neck-turn.png",
+    "image": "assets/images/workout/neck-turn.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -169,7 +169,7 @@ const moves = [
   },
   {
     "name": "Наклоны головой",
-    "image": "assets/images/exercises/neck-tilt.png",
+    "image": "assets/images/workout/neck-tilt.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -177,7 +177,7 @@ const moves = [
   },
   {
     "name": "Вращения локтями",
-    "image": "assets/images/exercises/elbow-circles.png",
+    "image": "assets/images/workout/elbow-circles.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -185,7 +185,7 @@ const moves = [
   },
   {
     "name": "Разминка коленей",
-    "image": "assets/images/exercises/knee-warmup.png",
+    "image": "assets/images/workout/knee-warmup.webp",
     "seconds": 40,
     "sets": 1,
     "rest": 20,
@@ -193,7 +193,7 @@ const moves = [
   },
   {
     "name": "Разминка тазобедренных суставов",
-    "image": "assets/images/exercises/hip-circles.png",
+    "image": "assets/images/workout/hip-circles.webp",
     "seconds": 40,
     "sets": 1,
     "rest": 20,
@@ -201,7 +201,7 @@ const moves = [
   },
   {
     "name": "Наклоны к ногам",
-    "image": "assets/images/exercises/forward-fold.png",
+    "image": "assets/images/workout/forward-fold.webp",
     "seconds": 20,
     "sets": 3,
     "rest": 20,
@@ -209,7 +209,7 @@ const moves = [
   },
   {
     "name": "Выпады назад",
-    "image": "assets/images/exercises/reverse-lunge.png",
+    "image": "assets/images/workout/reverse-lunge.webp",
     "seconds": 45,
     "sets": 3,
     "rest": 20,
@@ -217,7 +217,7 @@ const moves = [
   },
   {
     "name": "Берпи без прыжка",
-    "image": "assets/images/exercises/burpee.png",
+    "image": "assets/images/workout/burpee.webp",
     "seconds": 45,
     "sets": 3,
     "rest": 20,
@@ -225,7 +225,7 @@ const moves = [
   },
   {
     "name": "Разминка: наклоны корпуса",
-    "image": "assets/images/exercises/standing-side-bend.png",
+    "image": "assets/images/workout/standing-side-bend.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -233,7 +233,7 @@ const moves = [
   },
   {
     "name": "Разминка: повороты корпуса",
-    "image": "assets/images/exercises/torso-rotation.png",
+    "image": "assets/images/workout/torso-rotation.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -241,7 +241,7 @@ const moves = [
   },
   {
     "name": "Скручивания",
-    "image": "assets/images/exercises/crunch.png",
+    "image": "assets/images/workout/crunch.webp",
     "seconds": 30,
     "sets": 3,
     "rest": 20,
@@ -249,7 +249,7 @@ const moves = [
   },
   {
     "name": "Обратные скручивания",
-    "image": "assets/images/exercises/reverse-crunch.png",
+    "image": "assets/images/workout/reverse-crunch.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -257,7 +257,7 @@ const moves = [
   },
   {
     "name": "Боковая планка (левая)",
-    "image": "assets/images/exercises/full-side-plank.png",
+    "image": "assets/images/workout/full-side-plank.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -265,7 +265,7 @@ const moves = [
   },
   {
     "name": "Велосипед",
-    "image": "assets/images/exercises/bicycle-crunch.png",
+    "image": "assets/images/workout/bicycle-crunch.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -273,7 +273,7 @@ const moves = [
   },
   {
     "name": "Русский твист",
-    "image": "assets/images/exercises/russian-twist.png",
+    "image": "assets/images/workout/russian-twist.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -281,7 +281,7 @@ const moves = [
   },
   {
     "name": "Подъёмы ног лёжа",
-    "image": "assets/images/exercises/lying-leg-raise.png",
+    "image": "assets/images/workout/lying-leg-raise.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -289,7 +289,7 @@ const moves = [
   },
   {
     "name": "Ножницы",
-    "image": "assets/images/exercises/scissor-kicks.png",
+    "image": "assets/images/workout/scissor-kicks.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -297,7 +297,7 @@ const moves = [
   },
   {
     "name": "Растяжка пресса",
-    "image": "assets/images/exercises/cobra-stretch.png",
+    "image": "assets/images/workout/cobra-stretch.webp",
     "seconds": 30,
     "sets": 1,
     "rest": 20,
@@ -305,7 +305,7 @@ const moves = [
   },
   {
     "name": "Отжимания от пола",
-    "image": "assets/images/exercises/full-pushup.png",
+    "image": "assets/images/workout/full-pushup.webp",
     "seconds": 40,
     "sets": 3,
     "rest": 20,
@@ -313,7 +313,7 @@ const moves = [
   },
   {
     "name": "Обратные отжимания от стула",
-    "image": "assets/images/exercises/chair-dip.png",
+    "image": "assets/images/workout/chair-dip.webp",
     "seconds": 40,
     "sets": 3,
     "rest": 20,
@@ -321,7 +321,7 @@ const moves = [
   },
   {
     "name": "Планка на прямых руках",
-    "image": "assets/images/exercises/high-plank.png",
+    "image": "assets/images/workout/high-plank.webp",
     "seconds": 40,
     "sets": 1,
     "rest": 20,
@@ -329,7 +329,7 @@ const moves = [
   },
   {
     "name": "Лодочка",
-    "image": "assets/images/exercises/superman.png",
+    "image": "assets/images/workout/superman.webp",
     "seconds": 20,
     "sets": 3,
     "rest": 20,
@@ -337,7 +337,7 @@ const moves = [
   },
   {
     "name": "Разведение рук с резинкой",
-    "image": "assets/images/exercises/band-pull-apart.png",
+    "image": "assets/images/workout/band-pull-apart.webp",
     "seconds": 40,
     "sets": 3,
     "rest": 20,
@@ -345,7 +345,7 @@ const moves = [
   },
   {
     "name": "Разгибания рук с резинкой (трицепс)",
-    "image": "assets/images/exercises/band-triceps.png",
+    "image": "assets/images/workout/band-triceps.webp",
     "seconds": 40,
     "sets": 3,
     "rest": 20,
@@ -353,7 +353,7 @@ const moves = [
   },
   {
     "name": "Сгибания рук с резинкой (бицепс)",
-    "image": "assets/images/exercises/band-biceps.png",
+    "image": "assets/images/workout/band-biceps.webp",
     "seconds": 40,
     "sets": 3,
     "rest": 20,
@@ -361,7 +361,7 @@ const moves = [
   },
   {
     "name": "Подъёмы рук в стороны с резинкой",
-    "image": "assets/images/exercises/band-lateral-raise.png",
+    "image": "assets/images/workout/band-lateral-raise.webp",
     "seconds": 40,
     "sets": 3,
     "rest": 20,
@@ -369,7 +369,7 @@ const moves = [
   },
   {
     "name": "Растяжка плеча",
-    "image": "assets/images/exercises/cross-body-shoulder.png",
+    "image": "assets/images/workout/cross-body-shoulder.webp",
     "seconds": 20,
     "sets": 1,
     "rest": 20,
@@ -377,7 +377,7 @@ const moves = [
   },
   {
     "name": "Растяжка трицепса",
-    "image": "assets/images/exercises/triceps-stretch.png",
+    "image": "assets/images/workout/triceps-stretch.webp",
     "seconds": 20,
     "sets": 1,
     "rest": 20,
@@ -385,7 +385,7 @@ const moves = [
   },
   {
     "name": "Растяжка запястий",
-    "image": "assets/images/exercises/wrist-stretch.png",
+    "image": "assets/images/workout/wrist-stretch.webp",
     "seconds": 20,
     "sets": 1,
     "rest": 20,
@@ -393,7 +393,7 @@ const moves = [
   },
   {
     "name": "Растяжка квадрицепса",
-    "image": "assets/images/exercises/quadriceps-stretch.png",
+    "image": "assets/images/workout/quadriceps-stretch.webp",
     "seconds": 20,
     "sets": 1,
     "rest": 20,
@@ -401,7 +401,7 @@ const moves = [
   },
   {
     "name": "Растяжка задней поверхности бедра",
-    "image": "assets/images/exercises/hamstring-stretch.png",
+    "image": "assets/images/workout/hamstring-stretch.webp",
     "seconds": 40,
     "sets": 1,
     "rest": 20,
@@ -409,7 +409,7 @@ const moves = [
   },
   {
     "name": "Бабочка",
-    "image": "assets/images/exercises/butterfly-stretch.png",
+    "image": "assets/images/workout/butterfly-stretch.webp",
     "seconds": 40,
     "sets": 1,
     "rest": 20,
@@ -417,7 +417,7 @@ const moves = [
   },
   {
     "name": "Выпад с растяжкой",
-    "image": "assets/images/exercises/hip-flexor-stretch.png",
+    "image": "assets/images/workout/hip-flexor-stretch.webp",
     "seconds": 20,
     "sets": 1,
     "rest": 20,
@@ -425,7 +425,7 @@ const moves = [
   },
   {
     "name": "Скрутка сидя",
-    "image": "assets/images/exercises/seated-twist.png",
+    "image": "assets/images/workout/seated-twist.webp",
     "seconds": 20,
     "sets": 1,
     "rest": 20,
@@ -433,7 +433,7 @@ const moves = [
   },
   {
     "name": "Поза кошки-коровы",
-    "image": "assets/images/exercises/cat-cow.png",
+    "image": "assets/images/workout/cat-cow.webp",
     "seconds": 40,
     "sets": 1,
     "rest": 20,
@@ -441,7 +441,7 @@ const moves = [
   },
   {
     "name": "Растяжка спины лёжа",
-    "image": "assets/images/exercises/supine-twist.png",
+    "image": "assets/images/workout/supine-twist.webp",
     "seconds": 20,
     "sets": 1,
     "rest": 20,
@@ -449,7 +449,7 @@ const moves = [
   },
   {
     "name": "Боковые выпады",
-    "image": "assets/images/exercises/side-lunge.png",
+    "image": "assets/images/workout/side-lunge.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -457,7 +457,7 @@ const moves = [
   },
   {
     "name": "Приседания сумо",
-    "image": "assets/images/exercises/sumo-squat.png",
+    "image": "assets/images/workout/sumo-squat.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -465,7 +465,7 @@ const moves = [
   },
   {
     "name": "Стульчик у стены",
-    "image": "assets/images/exercises/wall-sit.png",
+    "image": "assets/images/workout/wall-sit.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -473,7 +473,7 @@ const moves = [
   },
   {
     "name": "Отведение ноги в сторону",
-    "image": "assets/images/exercises/standing-leg-side.png",
+    "image": "assets/images/workout/standing-leg-side.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -481,7 +481,7 @@ const moves = [
   },
   {
     "name": "Отведение ноги назад",
-    "image": "assets/images/exercises/standing-leg-back.png",
+    "image": "assets/images/workout/standing-leg-back.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -489,7 +489,7 @@ const moves = [
   },
   {
     "name": "Ракушка лёжа на боку",
-    "image": "assets/images/exercises/clamshell.png",
+    "image": "assets/images/workout/clamshell.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -497,7 +497,7 @@ const moves = [
   },
   {
     "name": "Подъём ноги лёжа на боку",
-    "image": "assets/images/exercises/side-leg-raise.png",
+    "image": "assets/images/workout/side-leg-raise.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -505,7 +505,7 @@ const moves = [
   },
   {
     "name": "Подъём согнутой ноги",
-    "image": "assets/images/exercises/donkey-kick.png",
+    "image": "assets/images/workout/donkey-kick.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -513,7 +513,7 @@ const moves = [
   },
   {
     "name": "Отведение ноги на четвереньках",
-    "image": "assets/images/exercises/fire-hydrant.png",
+    "image": "assets/images/workout/fire-hydrant.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -521,7 +521,7 @@ const moves = [
   },
   {
     "name": "Боковая планка с колен",
-    "image": "assets/images/exercises/side-plank-knees.png",
+    "image": "assets/images/workout/side-plank-knees.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -529,7 +529,7 @@ const moves = [
   },
   {
     "name": "Медленный скалолаз",
-    "image": "assets/images/exercises/slow-climber.png",
+    "image": "assets/images/workout/slow-climber.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -537,7 +537,7 @@ const moves = [
   },
   {
     "name": "Касание пяткой пола",
-    "image": "assets/images/exercises/heel-taps.png",
+    "image": "assets/images/workout/heel-taps.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -545,7 +545,7 @@ const moves = [
   },
   {
     "name": "Колено к груди лёжа",
-    "image": "assets/images/exercises/knee-to-chest.png",
+    "image": "assets/images/workout/knee-to-chest.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -553,7 +553,7 @@ const moves = [
   },
   {
     "name": "Наклоны таза лёжа",
-    "image": "assets/images/exercises/pelvic-tilt.png",
+    "image": "assets/images/workout/pelvic-tilt.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -561,7 +561,7 @@ const moves = [
   },
   {
     "name": "Повороты грудного отдела",
-    "image": "assets/images/exercises/thoracic-rotation.png",
+    "image": "assets/images/workout/thoracic-rotation.webp",
     "seconds": 30,
     "sets": 2,
     "rest": 20,
@@ -576,7 +576,7 @@ const programs = [
     "items": [
       {
         "name": "Повороты головы",
-        "image": "assets/images/exercises/neck-turn.png",
+        "image": "assets/images/workout/neck-turn.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -584,7 +584,7 @@ const programs = [
       },
       {
         "name": "Наклоны головой",
-        "image": "assets/images/exercises/neck-tilt.png",
+        "image": "assets/images/workout/neck-tilt.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -592,7 +592,7 @@ const programs = [
       },
       {
         "name": "Вращения плечами",
-        "image": "assets/images/exercises/shoulders.png",
+        "image": "assets/images/workout/shoulders.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -600,7 +600,7 @@ const programs = [
       },
       {
         "name": "Вращения локтями",
-        "image": "assets/images/exercises/elbow-circles.png",
+        "image": "assets/images/workout/elbow-circles.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -608,7 +608,7 @@ const programs = [
       },
       {
         "name": "Разминка коленей",
-        "image": "assets/images/exercises/knee-warmup.png",
+        "image": "assets/images/workout/knee-warmup.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 20,
@@ -616,7 +616,7 @@ const programs = [
       },
       {
         "name": "Разминка тазобедренных суставов",
-        "image": "assets/images/exercises/hip-circles.png",
+        "image": "assets/images/workout/hip-circles.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 20,
@@ -624,7 +624,7 @@ const programs = [
       },
       {
         "name": "Наклоны к ногам",
-        "image": "assets/images/exercises/forward-fold.png",
+        "image": "assets/images/workout/forward-fold.webp",
         "seconds": 20,
         "sets": 3,
         "rest": 20,
@@ -632,7 +632,7 @@ const programs = [
       },
       {
         "name": "Выпады назад",
-        "image": "assets/images/exercises/reverse-lunge.png",
+        "image": "assets/images/workout/reverse-lunge.webp",
         "seconds": 45,
         "sets": 3,
         "rest": 20,
@@ -640,7 +640,7 @@ const programs = [
       },
       {
         "name": "Берпи без прыжка",
-        "image": "assets/images/exercises/burpee.png",
+        "image": "assets/images/workout/burpee.webp",
         "seconds": 45,
         "sets": 3,
         "rest": 20,
@@ -655,7 +655,7 @@ const programs = [
     "items": [
       {
         "name": "Разминка: наклоны корпуса",
-        "image": "assets/images/exercises/standing-side-bend.png",
+        "image": "assets/images/workout/standing-side-bend.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -663,7 +663,7 @@ const programs = [
       },
       {
         "name": "Разминка: повороты корпуса",
-        "image": "assets/images/exercises/torso-rotation.png",
+        "image": "assets/images/workout/torso-rotation.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -671,7 +671,7 @@ const programs = [
       },
       {
         "name": "Разминка: подъёмы таза",
-        "image": "assets/images/exercises/bridge.png",
+        "image": "assets/images/workout/bridge.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -679,7 +679,7 @@ const programs = [
       },
       {
         "name": "Скручивания",
-        "image": "assets/images/exercises/crunch.png",
+        "image": "assets/images/workout/crunch.webp",
         "seconds": 30,
         "sets": 3,
         "rest": 20,
@@ -687,7 +687,7 @@ const programs = [
       },
       {
         "name": "Обратные скручивания",
-        "image": "assets/images/exercises/reverse-crunch.png",
+        "image": "assets/images/workout/reverse-crunch.webp",
         "seconds": 30,
         "sets": 2,
         "rest": 20,
@@ -695,7 +695,7 @@ const programs = [
       },
       {
         "name": "Планка",
-        "image": "assets/images/exercises/plank.png",
+        "image": "assets/images/workout/plank.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -703,7 +703,7 @@ const programs = [
       },
       {
         "name": "Боковая планка (левая)",
-        "image": "assets/images/exercises/full-side-plank.png",
+        "image": "assets/images/workout/full-side-plank.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -711,7 +711,7 @@ const programs = [
       },
       {
         "name": "Боковая планка (правая)",
-        "image": "assets/images/exercises/full-side-plank.png",
+        "image": "assets/images/workout/full-side-plank.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -719,7 +719,7 @@ const programs = [
       },
       {
         "name": "Велосипед",
-        "image": "assets/images/exercises/bicycle-crunch.png",
+        "image": "assets/images/workout/bicycle-crunch.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -727,7 +727,7 @@ const programs = [
       },
       {
         "name": "Русский твист",
-        "image": "assets/images/exercises/russian-twist.png",
+        "image": "assets/images/workout/russian-twist.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -735,7 +735,7 @@ const programs = [
       },
       {
         "name": "Подъёмы ног лёжа",
-        "image": "assets/images/exercises/lying-leg-raise.png",
+        "image": "assets/images/workout/lying-leg-raise.webp",
         "seconds": 30,
         "sets": 2,
         "rest": 20,
@@ -743,7 +743,7 @@ const programs = [
       },
       {
         "name": "Ножницы",
-        "image": "assets/images/exercises/scissor-kicks.png",
+        "image": "assets/images/workout/scissor-kicks.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -751,7 +751,7 @@ const programs = [
       },
       {
         "name": "Растяжка пресса",
-        "image": "assets/images/exercises/cobra-stretch.png",
+        "image": "assets/images/workout/cobra-stretch.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -759,7 +759,7 @@ const programs = [
       },
       {
         "name": "Поза ребёнка",
-        "image": "assets/images/exercises/child.png",
+        "image": "assets/images/workout/child.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -774,7 +774,7 @@ const programs = [
     "items": [
       {
         "name": "Разминка: круги руками",
-        "image": "assets/images/exercises/arm-circles.png",
+        "image": "assets/images/workout/arm-circles.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -782,7 +782,7 @@ const programs = [
       },
       {
         "name": "Разминка: вращения плечами",
-        "image": "assets/images/exercises/shoulders.png",
+        "image": "assets/images/workout/shoulders.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -790,7 +790,7 @@ const programs = [
       },
       {
         "name": "Разминка: вращения локтями",
-        "image": "assets/images/exercises/elbow-circles.png",
+        "image": "assets/images/workout/elbow-circles.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -798,7 +798,7 @@ const programs = [
       },
       {
         "name": "Разминка: наклоны корпуса",
-        "image": "assets/images/exercises/standing-side-bend.png",
+        "image": "assets/images/workout/standing-side-bend.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -806,7 +806,7 @@ const programs = [
       },
       {
         "name": "Отжимания от пола",
-        "image": "assets/images/exercises/full-pushup.png",
+        "image": "assets/images/workout/full-pushup.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 20,
@@ -814,7 +814,7 @@ const programs = [
       },
       {
         "name": "Обратные отжимания от стула",
-        "image": "assets/images/exercises/chair-dip.png",
+        "image": "assets/images/workout/chair-dip.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 20,
@@ -822,7 +822,7 @@ const programs = [
       },
       {
         "name": "Планка на прямых руках",
-        "image": "assets/images/exercises/high-plank.png",
+        "image": "assets/images/workout/high-plank.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 20,
@@ -830,7 +830,7 @@ const programs = [
       },
       {
         "name": "Лодочка",
-        "image": "assets/images/exercises/superman.png",
+        "image": "assets/images/workout/superman.webp",
         "seconds": 20,
         "sets": 3,
         "rest": 20,
@@ -838,7 +838,7 @@ const programs = [
       },
       {
         "name": "Тяга резинки к поясу",
-        "image": "assets/images/exercises/band-row.png",
+        "image": "assets/images/workout/band-row.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 20,
@@ -846,7 +846,7 @@ const programs = [
       },
       {
         "name": "Разведение рук с резинкой",
-        "image": "assets/images/exercises/band-pull-apart.png",
+        "image": "assets/images/workout/band-pull-apart.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 20,
@@ -854,7 +854,7 @@ const programs = [
       },
       {
         "name": "Разгибания рук с резинкой (трицепс)",
-        "image": "assets/images/exercises/band-triceps.png",
+        "image": "assets/images/workout/band-triceps.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 20,
@@ -862,7 +862,7 @@ const programs = [
       },
       {
         "name": "Сгибания рук с резинкой (бицепс)",
-        "image": "assets/images/exercises/band-biceps.png",
+        "image": "assets/images/workout/band-biceps.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 20,
@@ -870,7 +870,7 @@ const programs = [
       },
       {
         "name": "Подъёмы рук в стороны с резинкой",
-        "image": "assets/images/exercises/band-lateral-raise.png",
+        "image": "assets/images/workout/band-lateral-raise.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 20,
@@ -878,7 +878,7 @@ const programs = [
       },
       {
         "name": "Растяжка плеча",
-        "image": "assets/images/exercises/cross-body-shoulder.png",
+        "image": "assets/images/workout/cross-body-shoulder.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -886,7 +886,7 @@ const programs = [
       },
       {
         "name": "Растяжка трицепса",
-        "image": "assets/images/exercises/triceps-stretch.png",
+        "image": "assets/images/workout/triceps-stretch.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -901,7 +901,7 @@ const programs = [
     "items": [
       {
         "name": "Разминка: круги руками",
-        "image": "assets/images/exercises/arm-circles.png",
+        "image": "assets/images/workout/arm-circles.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -909,7 +909,7 @@ const programs = [
       },
       {
         "name": "Разминка: вращения плечами",
-        "image": "assets/images/exercises/shoulders.png",
+        "image": "assets/images/workout/shoulders.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -917,7 +917,7 @@ const programs = [
       },
       {
         "name": "Разминка: наклоны корпуса",
-        "image": "assets/images/exercises/standing-side-bend.png",
+        "image": "assets/images/workout/standing-side-bend.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -925,7 +925,7 @@ const programs = [
       },
       {
         "name": "Разминка: вращения тазом",
-        "image": "assets/images/exercises/hip-circles.png",
+        "image": "assets/images/workout/hip-circles.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -933,7 +933,7 @@ const programs = [
       },
       {
         "name": "Разминка: разогрев коленей",
-        "image": "assets/images/exercises/knee-warmup.png",
+        "image": "assets/images/workout/knee-warmup.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 20,
@@ -941,7 +941,7 @@ const programs = [
       },
       {
         "name": "Растяжка плеча",
-        "image": "assets/images/exercises/cross-body-shoulder.png",
+        "image": "assets/images/workout/cross-body-shoulder.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -949,7 +949,7 @@ const programs = [
       },
       {
         "name": "Растяжка трицепса",
-        "image": "assets/images/exercises/triceps-stretch.png",
+        "image": "assets/images/workout/triceps-stretch.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -957,7 +957,7 @@ const programs = [
       },
       {
         "name": "Растяжка запястий",
-        "image": "assets/images/exercises/wrist-stretch.png",
+        "image": "assets/images/workout/wrist-stretch.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -965,7 +965,7 @@ const programs = [
       },
       {
         "name": "Наклон к прямым ногам",
-        "image": "assets/images/exercises/forward-fold.png",
+        "image": "assets/images/workout/forward-fold.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 20,
@@ -973,7 +973,7 @@ const programs = [
       },
       {
         "name": "Растяжка квадрицепса",
-        "image": "assets/images/exercises/quadriceps-stretch.png",
+        "image": "assets/images/workout/quadriceps-stretch.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -981,7 +981,7 @@ const programs = [
       },
       {
         "name": "Растяжка задней поверхности бедра",
-        "image": "assets/images/exercises/hamstring-stretch.png",
+        "image": "assets/images/workout/hamstring-stretch.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 20,
@@ -989,7 +989,7 @@ const programs = [
       },
       {
         "name": "Бабочка",
-        "image": "assets/images/exercises/butterfly-stretch.png",
+        "image": "assets/images/workout/butterfly-stretch.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 20,
@@ -997,7 +997,7 @@ const programs = [
       },
       {
         "name": "Выпад с растяжкой",
-        "image": "assets/images/exercises/hip-flexor-stretch.png",
+        "image": "assets/images/workout/hip-flexor-stretch.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -1005,7 +1005,7 @@ const programs = [
       },
       {
         "name": "Боковой наклон",
-        "image": "assets/images/exercises/standing-side-bend.png",
+        "image": "assets/images/workout/standing-side-bend.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -1013,7 +1013,7 @@ const programs = [
       },
       {
         "name": "Скрутка сидя",
-        "image": "assets/images/exercises/seated-twist.png",
+        "image": "assets/images/workout/seated-twist.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -1021,7 +1021,7 @@ const programs = [
       },
       {
         "name": "Поза кошки-коровы",
-        "image": "assets/images/exercises/cat-cow.png",
+        "image": "assets/images/workout/cat-cow.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 20,
@@ -1029,7 +1029,7 @@ const programs = [
       },
       {
         "name": "Поза ребёнка",
-        "image": "assets/images/exercises/child.png",
+        "image": "assets/images/workout/child.webp",
         "seconds": 45,
         "sets": 1,
         "rest": 20,
@@ -1037,7 +1037,7 @@ const programs = [
       },
       {
         "name": "Растяжка спины лёжа",
-        "image": "assets/images/exercises/supine-twist.png",
+        "image": "assets/images/workout/supine-twist.webp",
         "seconds": 20,
         "sets": 1,
         "rest": 20,
@@ -1052,7 +1052,7 @@ const programs = [
     "items": [
       {
         "name": "Шаг на месте",
-        "image": "assets/images/exercises/march.png",
+        "image": "assets/images/workout/march.webp",
         "seconds": 60,
         "sets": 1,
         "rest": 25,
@@ -1060,7 +1060,7 @@ const programs = [
       },
       {
         "name": "Приставной шаг",
-        "image": "assets/images/exercises/side-step.png",
+        "image": "assets/images/workout/side-step.webp",
         "seconds": 45,
         "sets": 2,
         "rest": 25,
@@ -1068,7 +1068,7 @@ const programs = [
       },
       {
         "name": "Приседания",
-        "image": "assets/images/exercises/squat.png",
+        "image": "assets/images/workout/squat.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 25,
@@ -1076,7 +1076,7 @@ const programs = [
       },
       {
         "name": "Ягодичный мост",
-        "image": "assets/images/exercises/bridge.png",
+        "image": "assets/images/workout/bridge.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 25,
@@ -1084,7 +1084,7 @@ const programs = [
       },
       {
         "name": "Подъёмы на носки",
-        "image": "assets/images/exercises/heel-raise.png",
+        "image": "assets/images/workout/heel-raise.webp",
         "seconds": 40,
         "sets": 2,
         "rest": 25,
@@ -1092,7 +1092,7 @@ const programs = [
       },
       {
         "name": "Растяжка икроножных мышц",
-        "image": "assets/images/exercises/calf-stretch.png",
+        "image": "assets/images/workout/calf-stretch.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 25,
@@ -1100,7 +1100,7 @@ const programs = [
       },
       {
         "name": "Спокойное дыхание стоя",
-        "image": "assets/images/exercises/breathing.png",
+        "image": "assets/images/workout/breathing.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 25,
@@ -1115,7 +1115,7 @@ const programs = [
     "items": [
       {
         "name": "Шаг на месте",
-        "image": "assets/images/exercises/march.png",
+        "image": "assets/images/workout/march.webp",
         "seconds": 60,
         "sets": 1,
         "rest": 25,
@@ -1123,7 +1123,7 @@ const programs = [
       },
       {
         "name": "Круги руками",
-        "image": "assets/images/exercises/arm-circles.png",
+        "image": "assets/images/workout/arm-circles.webp",
         "seconds": 30,
         "sets": 1,
         "rest": 25,
@@ -1131,7 +1131,7 @@ const programs = [
       },
       {
         "name": "Приставной шаг",
-        "image": "assets/images/exercises/side-step.png",
+        "image": "assets/images/workout/side-step.webp",
         "seconds": 45,
         "sets": 2,
         "rest": 25,
@@ -1139,7 +1139,7 @@ const programs = [
       },
       {
         "name": "Приседания",
-        "image": "assets/images/exercises/squat.png",
+        "image": "assets/images/workout/squat.webp",
         "seconds": 45,
         "sets": 3,
         "rest": 25,
@@ -1147,7 +1147,7 @@ const programs = [
       },
       {
         "name": "Отжимания с колен",
-        "image": "assets/images/exercises/knee-push.png",
+        "image": "assets/images/workout/knee-push.webp",
         "seconds": 35,
         "sets": 3,
         "rest": 25,
@@ -1155,7 +1155,7 @@ const programs = [
       },
       {
         "name": "Ягодичный мост",
-        "image": "assets/images/exercises/bridge.png",
+        "image": "assets/images/workout/bridge.webp",
         "seconds": 40,
         "sets": 3,
         "rest": 25,
@@ -1163,7 +1163,7 @@ const programs = [
       },
       {
         "name": "Вытяжение руки и ноги на четвереньках",
-        "image": "assets/images/exercises/bird-dog.png",
+        "image": "assets/images/workout/bird-dog.webp",
         "seconds": 40,
         "sets": 2,
         "rest": 25,
@@ -1171,7 +1171,7 @@ const programs = [
       },
       {
         "name": "Поза ребёнка",
-        "image": "assets/images/exercises/child.png",
+        "image": "assets/images/workout/child.webp",
         "seconds": 40,
         "sets": 1,
         "rest": 25,
@@ -1179,7 +1179,7 @@ const programs = [
       },
       {
         "name": "Спокойное дыхание стоя",
-        "image": "assets/images/exercises/breathing.png",
+        "image": "assets/images/workout/breathing.webp",
         "seconds": 45,
         "sets": 1,
         "rest": 25,

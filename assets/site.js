@@ -42,7 +42,7 @@ function profile(){
   };
 }
 function catalog(){
-  main.innerHTML=`<section class="page"><h1>Упражнения</h1>${moves.map((m,i)=>`<button class="row" data-id="${i}"><img loading="lazy" src="${m.image}" alt="">${m.name}<b aria-hidden="true"></b></button>`).join('')}
+  main.innerHTML=`<section class="page"><h1>Упражнения</h1>${moves.map((m,i)=>`<button class="row" data-id="${i}"><img loading="lazy" decoding="async" width="240" height="160" style="height:auto" src="${m.image.replace("/workout/", "/thumbs/")}" alt="">${m.name}<b aria-hidden="true"></b></button>`).join('')}
   <div class="actions bar"><span id="amount"></span><button class="primary" id="next">Дальше →</button></div></section>`;
   function update(el,i){
     const picked=selected.some(m=>m.id===i);
@@ -89,9 +89,16 @@ function steps(items){
   });
   return list;
 }
+function preloadCard(src){
+  if(!src || typeof Image==='undefined' || run.preloaded===src)return;
+  run.preloaded=src;
+  run.preview=new Image();
+  run.preview.src=src;
+}
 function start(plan){
   try{audio??=new AudioContext();audio.resume()}catch{}
   run={plan,list:steps(plan.items),done:new Set(),i:0,spent:0};
+  preloadCard(run.list[0].m.image);
   document.body.classList.add('play');scrollTo(0,0);countdown();
 }
 function countdown(){
@@ -120,6 +127,8 @@ function display(){
   <img src="${next.m.image}" alt=""><h2>${s.rest?'Отдых. Далее: ':''}${next.m.name}</h2>
   <div>${s.rest?'Отдых':'Подход '+s.set+' из '+s.m.sets+(s.m.sides>1?' · Сторона '+s.side:'')} · <strong id="clock"></strong></div>
   <div class="track"><div></div></div><div class="actions"><button id="prev" ${r.i?'':'disabled'}>Назад</button><button id="pause">Пауза</button><button id="forward">${s.rest?'Пропустить отдых':'Далее'}</button></div></section>`;
+  const upcoming=r.list.slice(r.i+1).find(step=>step.m && step.m.image!==next.m.image);
+  preloadCard(upcoming?.m.image);
   function freeze(){clearInterval(interval);r.spent+=performance.now()-r.begin}
   function play(){r.begin=performance.now();interval=setInterval(tick,50);tick()}
   function tick(){
